@@ -6,13 +6,13 @@
 
 ## Books
 
-### Reasoning Kingdom · 推理王国
+### Reasoning Kingdom
 
 An open-source trilogy on the mechanisms of AI reasoning. From entropy to boundaries, asking what intelligence really is.
 
 [Read online](https://datawhalechina.github.io/reasoning-kingdom/) · [GitHub](https://github.com/datawhalechina/reasoning-kingdom)
 
-### The Terrain of Learning · 学习的地形
+### The Terrain of Learning
 
 An introduction to reasoning geometry and the dynamics of intelligence. Parameter space is terrain, the loss function is altitude, and training is movement down the slope.
 
